@@ -60,7 +60,7 @@ Reviewed (not executed): 22 tables, RLS on problems/profiles/images, column-leve
 | Unknown route / missing param | 404 / 400 |
 | Supabase unreachable | `/locations/districts` 500 clean; server did not crash |
 
-**Pending — require real Supabase credentials and a browser (NOT tested, so not claimed):** registration and login, token refresh, profile creation trigger, role-based authorization for real users, issue creation, evidence upload and signed URLs, location dropdown data, admin RPCs, and responsive layout in a real browser. CSS contains mobile breakpoints (760 px, 1100 px) but I did not render them.
+**Pending — require real base credentials and a browser (NOT tested, so not claimed):** registration and login, token refresh, profile creation trigger, role-based authorization for real users, issue creation, evidence upload and signed URLs, location dropdown data, admin RPCs, and responsive layout in a real browser. CSS contains mobile breakpoints (760 px, 1100 px) but I did not render them.
 
 ## 7. Remaining issues and items needing your approval
 1. **No "my reports" API.** `GET /problems` does not return `reporter_id` nor accept a `mine` filter, so "My reports" shows everything visible to the account (the page says so). Proposed fix: add a `mine=true` filter to the existing route. This is a backend code change only, no migration. Needs your approval.
